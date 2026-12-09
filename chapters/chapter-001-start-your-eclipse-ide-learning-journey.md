@@ -49,3 +49,5 @@ public class Hello {
 ```
 
 Replace the sample name and goal with your own. A common beginner mistake is to expect the IDE to save unsaved edits before a run; save the file first so the run uses the version you can see.
+
+**Solution:** The program prints `Name: Ashish` and `Goal: Learn Java with Eclipse`, each on its own line. Replace those two string values with your own name and learning goal, save the file, and run `Hello` again.
