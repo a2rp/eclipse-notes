@@ -30,3 +30,7 @@ int main(void) {
 **Solution:** Create a C project with a configured compiler, build and run it. The terminal/console prints `Hello from CDT`. A missing compiler or linker should be fixed in toolchain settings, not by editing valid C syntax.
 
 C and C++ have different language rules from Java; do not assume Java project settings apply to CDT.
+
+## References
+
+- [Eclipse CDT User Guide](https://help.eclipse.org/latest/topic/org.eclipse.cdt.doc.user/concepts/cdt_cprojects.htm)

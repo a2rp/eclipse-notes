@@ -24,3 +24,7 @@ Add `module-info.java` with `module com.example.greetings { }` and place a class
 **Solution:** Ensure the project uses a Java level with module support, put the descriptor at the module source root, and build. If another module must use a package, export it and declare the dependency from the consumer.
 
 Do not add a module descriptor to a simple project unless you need module boundaries; it adds configuration that must be maintained.
+
+## References
+
+- [Java Platform Module System](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/module-summary.html)

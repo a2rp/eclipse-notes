@@ -24,3 +24,7 @@ Run the wrapper's test task and record whether tests pass or fail.
 **Solution:** Open a terminal in the project root and execute the platform's wrapper command. A successful run ends with a successful task summary; a failure provides a task and diagnostic to investigate. The same task can be run through Eclipse's Gradle integration.
 
 Do not delete wrapper files to fix an import issue; inspect the wrapper distribution and network/proxy settings first.
+
+## References
+
+- [Gradle Wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html)

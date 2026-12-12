@@ -24,3 +24,7 @@ Deploy a minimal page that displays `Local server is ready`, then load it from t
 **Solution:** Create the page in the web root, publish the project, and request its local URL. The expected response contains the message. If deployment fails, check project facet/API level, server runtime, and logs.
 
 Do not hard-code local server ports into shared code when they belong in environment configuration.
+
+## References
+
+- [Eclipse server tools](https://help.eclipse.org/latest/topic/org.eclipse.wst.server.ui.doc.user/topics/overview.html)

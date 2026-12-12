@@ -24,3 +24,7 @@ Put `GreetingService` in `core` and a `Main` class in `app` that uses it.
 **Solution:** Declare the core module and dependency in the build system, import/refresh the multi-module project, then run app. The output should come from the service. Verify both IDE and wrapper builds succeed.
 
 Do not manually add project references that contradict Maven/Gradle module definitions.
+
+## References
+
+- [Maven multi-module projects](https://maven.apache.org/guides/mini/guide-multiple-modules.html)

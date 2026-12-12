@@ -24,3 +24,7 @@ For `discount(rate)`, return `0` when rate is invalid (<0 or >1) and otherwise r
 **Solution:** Test `-0.1` and `1.1` for invalid results and `0`, `0.5`, `1` for allowed boundaries. Run coverage; verify both invalid branches and valid path execute, and assert each exact result.
 
 If a line is uncovered, decide whether it is a requirement, dead code, or an exceptional path before changing coverage targets.
+
+## References
+
+- [EclEmma Java Code Coverage](https://www.eclemma.org/userdoc/)

@@ -24,3 +24,7 @@ Document one project build command and run it from the repository root and Eclip
 **Solution:** Use the project's Maven/Gradle wrapper if available, record the exact task, and compare results. If one path fails, inspect the first meaningful diagnostic and environment differences rather than changing code blindly.
 
 A successful IDE build alone is not enough if the project must also build in CI or on teammates' computers.
+
+## References
+
+- [Eclipse m2e](https://eclipse.dev/m2e/)

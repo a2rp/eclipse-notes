@@ -24,3 +24,7 @@ For a simple web app, identify the IDE tooling, build file, server runtime, depl
 **Solution:** IDE tooling edits/builds/deploys; Maven/Gradle describes dependencies; server executes the web application; WAR or configured artifact is deployed; browser sends requests and displays responses. Each piece has a separate role.
 
 Do not deploy an unknown project to a shared production server while learning; use a local or isolated test environment.
+
+## References
+
+- [Eclipse Web Tools Platform](https://eclipse.dev/webtools/)

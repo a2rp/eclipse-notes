@@ -24,3 +24,7 @@ Change a method to handle an empty string, add tests, and prepare the Git diff.
 **Solution:** Add an explicit empty-input behavior, write one test for empty and one for normal input, run the suite, format the file, and stage only related source/tests. Describe the behavior in the commit message.
 
 A review should discuss code, not attack the author. Ask focused questions and explain suggested changes.
+
+## References
+
+- [Eclipse formatter profiles](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/preferences/java/codestyle/ref-preferences-formatter.htm)

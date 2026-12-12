@@ -24,3 +24,7 @@ Build a program that prints `Release check`, package it, and run the artifact ou
 **Solution:** Use the project build tool or runnable JAR export, ensure the manifest has the correct main class, then run `java -jar app.jar`. The output should be `Release check`; resolve missing dependencies in packaging configuration.
 
 Do not ship an artifact until its Java runtime requirement and included dependencies are documented and tested.
+
+## References
+
+- [Eclipse Java export wizard](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-37.htm)

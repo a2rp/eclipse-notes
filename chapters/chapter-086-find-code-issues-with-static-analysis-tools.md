@@ -28,3 +28,7 @@ System.out.println(total);
 **Solution:** Remove `unused` if it is not needed, or include it in a meaningful calculation. Rebuild and run relevant tests; do not suppress the warning just to make the list empty.
 
 Keep analysis configuration under version control when the team expects the same checks on every machine.
+
+## References
+
+- [SonarLint for Eclipse](https://docs.sonarsource.com/sonarlint/eclipse/)

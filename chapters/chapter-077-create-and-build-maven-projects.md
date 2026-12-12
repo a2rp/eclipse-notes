@@ -33,3 +33,7 @@ public class App {
 **Solution:** Put it under `src/main/java/com/example/App.java`, ensure the POM has a Java compiler level supported by your JDK, update the project, and run `App`. Console should display `Maven ready`.
 
 If dependencies appear missing, update the Maven project and inspect the Problems view; do not manually add duplicate JARs before checking Maven resolution.
+
+## References
+
+- [Maven getting started](https://maven.apache.org/guides/getting-started/index.html)

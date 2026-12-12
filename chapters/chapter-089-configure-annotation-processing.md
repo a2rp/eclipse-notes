@@ -24,3 +24,7 @@ Use a small project that generates a class, then disable annotation processing i
 **Solution:** The IDE reports the generated symbol missing. Re-enable processing, refresh/clean the project, and verify the generated source appears. The exact processor depends on the project; use a trusted dependency and keep its version fixed.
 
 Never install an annotation processor from an unknown source: processors execute during builds and can run code on your machine.
+
+## References
+
+- [Eclipse annotation processing](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-apt.htm)

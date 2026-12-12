@@ -28,3 +28,7 @@ static double discounted(double price, double rate) {
 **Solution test:** `assertEquals(80.0, discounted(100.0, 0.20), 0.0001);` checks a 20% discount. Add tests for 0% and 100% if those rates are allowed. Run with JUnit and confirm green results.
 
 A test that merely calls a method without asserting anything may pass even when the result is wrong.
+
+## References
+
+- [JUnit 5 user guide](https://junit.org/junit5/docs/current/user-guide/)

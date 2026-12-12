@@ -24,3 +24,7 @@ Create a Gradle Java application with a `main` class that prints `Gradle ready`.
 **Solution:** Apply the Java/application plugin appropriate to the Gradle version, configure the main class if the application plugin is used, place code in `src/main/java`, refresh Eclipse, and run the application task. Verify the Console text.
 
 If the model import fails, inspect the Gradle sync output and configured Gradle JVM before changing source files.
+
+## References
+
+- [Gradle user manual](https://docs.gradle.org/current/userguide/userguide.html)

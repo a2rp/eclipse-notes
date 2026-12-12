@@ -24,3 +24,7 @@ Write tests for a method that returns the larger of two integers, including equa
 **Solution:** Assert `max(3, 7) == 7`, `max(9, 2) == 9`, and `max(4, 4) == 4`. Run the class, then the package suite. These cases cover both branches and equality.
 
 If tests pass alone but fail in a suite, investigate shared state or order dependence instead of disabling the failing test.
+
+## References
+
+- [Eclipse JUnit support](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-junit.htm)

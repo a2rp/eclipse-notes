@@ -24,3 +24,7 @@ A method changed recently and now returns the wrong value. Use history to compar
 **Solution:** Find the file history, identify the change that altered the calculation, compare both revisions, and restore or correct the intended logic. Add a regression test so the expected result remains protected.
 
 Do not rewrite shared history to hide a mistake; use a new corrective commit unless your team has explicitly agreed otherwise.
+
+## References
+
+- [EGit history](https://help.eclipse.org/latest/topic/org.eclipse.egit.doc/help/EGit/User_Guide/History_View.html)

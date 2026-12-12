@@ -24,3 +24,7 @@ Write JSON for an application with name `Notes` and `debug` set to false.
 **Solution:** `{"name":"Notes","debug":false}`. Save it as `settings.json` and validate it with the available editor/parser. Do not store credentials in this file if it is committed.
 
 A syntax-coloring editor may not validate business meaning; a valid file can still contain an unsupported setting.
+
+## References
+
+- [Eclipse XML editor](https://help.eclipse.org/latest/topic/org.eclipse.wst.xml.ui.doc.user/concepts/cxml_editor.html)

@@ -24,3 +24,7 @@ For a small project, list each direct dependency, its purpose, scope, and who ma
 **Solution:** Keep only dependencies with an identified use, assign a scope matching where it is needed, and define versions through the project's central policy. Run tests and package the app after changes.
 
 Do not upgrade many dependencies at once without tests; isolate changes so regressions are attributable.
+
+## References
+
+- [Maven dependency management](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html)

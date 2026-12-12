@@ -24,3 +24,7 @@ Choose a non-Java language and list IDE editor, compiler/runtime, project/build 
 **Solution example:** For Python: Python editor plug-in, Python interpreter, project/environment configuration, test runner, and debugger support. Verify that each component is installed and version-compatible before coding.
 
 Do not install several overlapping language plug-ins at once; add one, test it, and keep the setup understandable.
+
+## References
+
+- [Eclipse Marketplace](https://marketplace.eclipse.org/)

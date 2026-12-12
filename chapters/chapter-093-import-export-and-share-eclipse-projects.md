@@ -24,3 +24,7 @@ Create a small Java project, add a build file, commit source and needed project 
 **Solution:** Clone or copy the repository into a separate location and import using its build system. Refresh, build, and run. Exclude generated output and machine-local paths unless specifically required.
 
 If import creates duplicate projects, inspect names and locations before deleting anything; you may have imported the same folder twice.
+
+## References
+
+- [Importing and exporting projects](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-42.htm)

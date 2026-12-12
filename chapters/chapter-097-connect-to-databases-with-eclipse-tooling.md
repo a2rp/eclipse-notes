@@ -24,3 +24,7 @@ Given table `books(id, title)`, write a query to retrieve titles without modifyi
 **Solution:** `SELECT title FROM books ORDER BY title;`. This query reads rows and sorts the result; it does not alter the database.
 
 Use parameterized SQL for user-supplied values in application code; do not concatenate raw input into a query.
+
+## References
+
+- [Eclipse Data Tools Platform](https://projects.eclipse.org/projects/technology.datatools)

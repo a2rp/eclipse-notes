@@ -28,3 +28,7 @@ for (int i = 0; i <= 3; i++) {
 **Solution:** The loop prints 0, 1, 2, 3. If exactly three items indexed 0 through 2 are intended, use `i < 3`. Set a breakpoint and inspect `i` to verify each pass.
 
 Do not ignore native debugger warnings about mismatched binaries; rebuild and launch the correct target.
+
+## References
+
+- [Eclipse CDT User Guide](https://help.eclipse.org/latest/topic/org.eclipse.cdt.doc.user/tasks/cdt_o_build_task.htm)

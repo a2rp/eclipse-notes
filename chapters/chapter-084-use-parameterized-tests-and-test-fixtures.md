@@ -24,3 +24,7 @@ Check that `isAdult(age)` is false for 17 and true for 18 and 40.
 **Solution:** Use three parameter rows `(17,false)`, `(18,true)`, and `(40,true)` and assert the returned Boolean equals expected. If the chosen JUnit parameterized-test module is not configured, add it through the build file and refresh.
 
 Make every test case readable; a long anonymous data list is hard to maintain.
+
+## References
+
+- [JUnit 5 parameterized tests](https://junit.org/junit5/docs/current/user-guide/#writing-tests-parameterized-tests)

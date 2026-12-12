@@ -24,3 +24,7 @@ Update a Maven project so JUnit Jupiter is available to test sources only.
 **Solution:** Add the dependency with its test scope to `pom.xml`, use a version approved for the project, update Maven, then write a test under `src/test/java`. Verify main sources do not rely on the test library.
 
 Avoid declaring the same dependency at several versions in one POM; resolve dependency management centrally and inspect the dependency tree when conflicts appear.
+
+## References
+
+- [Maven dependency mechanism](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html)
