@@ -24,3 +24,7 @@ Change `total(price)` to `total(price, taxRate)` where total is price plus tax.
 **Solution:** `static double total(double price, double taxRate) { return price * (1 + taxRate); }` For `total(100, 0.08)`, result is `108.0`. Update every call intentionally.
 
 For public libraries, consider deprecation or overloads instead of abruptly removing an existing signature.
+
+## References
+
+- [Java refactorings](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/refactoring/ref-refactorings.htm)

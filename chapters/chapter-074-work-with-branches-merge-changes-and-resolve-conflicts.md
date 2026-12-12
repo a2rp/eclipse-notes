@@ -24,3 +24,7 @@ Branch A changes message to `Hello`; branch B changes it to `Hello!`. Resolve to
 **Solution:** Final code: `System.out.println("Hello, Mina!");`. Remove all conflict markers and run the class; expected output includes the name and punctuation.
 
 Do not merge while important uncommitted edits are hidden in the working tree.
+
+## References
+
+- [EGit branches and merging](https://help.eclipse.org/latest/topic/org.eclipse.egit.doc/help/EGit/User_Guide/Tasks.html)

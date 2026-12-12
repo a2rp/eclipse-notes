@@ -24,3 +24,7 @@ Save a method returning `a + b`, change it to `a - b`, then recover the earlier 
 **Solution:** Open the file's local history, compare the saved entries, and restore the version containing addition. Run a test such as `add(5, 2)`; expected result is `7`.
 
 For important changes, commit to Git before experimenting; local history is a convenience layer only.
+
+## References
+
+- [Local history](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-12.htm)

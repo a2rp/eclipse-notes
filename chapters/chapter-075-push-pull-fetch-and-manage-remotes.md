@@ -24,3 +24,7 @@ Fetch a remote, inspect incoming commits, integrate the intended branch, run tes
 **Solution:** Fetch first; compare the remote-tracking branch with your current branch. Merge or rebase according to team policy, resolve conflicts, test, and push. Never force push just to bypass a rejection without understanding the history.
 
 If a repository has multiple remotes, confirm the destination name before pushing sensitive or unpublished work.
+
+## References
+
+- [EGit remote operations](https://help.eclipse.org/latest/topic/org.eclipse.egit.doc/help/EGit/User_Guide/Tasks.html)

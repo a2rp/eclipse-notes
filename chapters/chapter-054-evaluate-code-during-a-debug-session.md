@@ -29,3 +29,7 @@ Pause before the assignment and evaluate `score >= 75`.
 **Solution:** The expression is `false`; the threshold is 75 and score is 72. If the intended threshold is 70, fix the requirement/code deliberately, then rerun rather than editing values only in the debugger.
 
 When the debugger offers to change a variable value, use that only for a temporary experiment; the source code remains unchanged.
+
+## References
+
+- [Java debugging](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-evaluating_expressions.htm)

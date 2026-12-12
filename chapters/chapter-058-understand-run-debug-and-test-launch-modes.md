@@ -24,3 +24,7 @@ Create `main` that prints `app`, and a test that asserts `2 + 2 == 4`. Run both 
 **Solution:** Java Application prints `app`; the test runner reports one passing test. A failing test should show an assertion and source location, not just Console text.
 
 A common mistake is repeatedly pressing Run and accidentally relaunching an old main configuration instead of the selected test.
+
+## References
+
+- [Launching Java programs](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-java-local-configuration.htm)

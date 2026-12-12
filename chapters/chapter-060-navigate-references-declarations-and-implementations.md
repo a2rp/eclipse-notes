@@ -24,3 +24,7 @@ Create interface `Notifier` with `send(String)`, class `ConsoleNotifier` impleme
 **Solution:** Open Implementation on `send` finds `ConsoleNotifier.send`; Find References locates the caller and implementation. The caller can remain independent of the concrete type.
 
 When changing a public API, inspect references across the whole workspace and tests, not only the file currently open.
+
+## References
+
+- [Java editor navigation](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/ref-java-editor.htm)

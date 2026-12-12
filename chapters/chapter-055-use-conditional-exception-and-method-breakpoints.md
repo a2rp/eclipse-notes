@@ -29,3 +29,7 @@ for (String name : names) {
 **Solution:** Add an exception breakpoint for `NullPointerException`; debug pauses on the second element at `toUpperCase()`. Fix by validating `name` before calling the method, for example `if (name != null) ...`.
 
 Remove or disable advanced breakpoints after diagnosis; otherwise later debug sessions may stop unexpectedly.
+
+## References
+
+- [Java breakpoints](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-breakpoints.htm)

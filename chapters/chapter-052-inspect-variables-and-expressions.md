@@ -29,3 +29,7 @@ for (int value : new int[] {2, 4, 6}) {
 **Solution:** Break inside the loop and inspect `value` and `total` on each pass. Totals after each addition are `2`, `6`, and `12`.
 
 If an object field looks wrong, trace where it was assigned and inspect its value before and after that assignment.
+
+## References
+
+- [Variables view](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/views/ref-variables_view.htm)

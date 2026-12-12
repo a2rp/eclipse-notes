@@ -24,3 +24,7 @@ Move `price * quantity` from a long method into `calculateTotal(price, quantity)
 **Solution:** Select the expression and use Extract Method, name it `calculateTotal`, and review generated parameters/return. Verify `calculateTotal(3.0, 4)` returns `12.0` and run tests.
 
 Commit or otherwise checkpoint before a broad refactor so the original state is easy to restore.
+
+## References
+
+- [Java refactoring](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/concepts/concept-refactoring.htm)

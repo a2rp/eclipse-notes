@@ -28,3 +28,7 @@ double finalPrice = price * (1 - discount);
 **Solution:** Watch `price * (1 - discount)` while stepping. The result is `85.0`; `finalPrice` should match it after the assignment executes.
 
 An expression may show an error if its variables are not in scope or if the selected frame belongs to another method. Select the correct frame first.
+
+## References
+
+- [Expressions view](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/views/ref-expressions_view.htm)

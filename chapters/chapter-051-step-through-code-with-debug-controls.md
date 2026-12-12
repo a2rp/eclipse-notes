@@ -30,3 +30,7 @@ public static void main(String[] args) {
 **Solution:** Break on the call. Step Into shows `a = 2` and `b = 3`; Step Over on the return computes `5`; Step Return returns to `main`; `answer` is `5`.
 
 Do not confuse the highlighted current line with an error marker. It shows where execution is paused.
+
+## References
+
+- [Java debugging](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-debug.htm)

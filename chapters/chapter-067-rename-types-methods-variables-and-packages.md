@@ -30,3 +30,7 @@ static double calculateDiscountedPrice(double price) {
 **Solution:** Use Rename on the method and parameter; call sites should update for the method. `calculateDiscountedPrice(100)` returns `90.0`.
 
 If reflection or serialized names rely on an identifier, inspect that behavior manually because a refactoring may not detect string-based references.
+
+## References
+
+- [Rename refactoring](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/refactoring/ref-rename.htm)

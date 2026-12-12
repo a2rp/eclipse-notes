@@ -24,3 +24,7 @@ One branch prints `Hello`, another appends a user's name. Merge them to print `H
 **Solution:** Keep the shared greeting logic and combine the name from the second change: `System.out.println("Hello, " + name + "!");`. Build and run with `name = "Mina"`; expected output is `Hello, Mina!`.
 
 Do not mark a conflict resolved until conflict markers are removed and the resulting code expresses the intended behavior.
+
+## References
+
+- [Comparing resources](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-6.htm)

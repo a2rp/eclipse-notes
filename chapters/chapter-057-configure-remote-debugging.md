@@ -24,3 +24,7 @@ Run a disposable Java process with debugging bound to localhost on port `5005`, 
 **Solution:** Configure the JVM's documented JDWP options for your Java version, use `localhost:5005` in Eclipse, and confirm the breakpoint is reached. Keep the port local; do not copy this setup to a public server.
 
 If Eclipse says connection refused, verify the JVM is listening, host/port are correct, and firewall policy permits the local connection.
+
+## References
+
+- [Remote Java application launch](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/ref-remotejava-app.htm)

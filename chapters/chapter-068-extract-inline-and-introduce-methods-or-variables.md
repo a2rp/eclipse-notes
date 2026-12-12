@@ -24,3 +24,7 @@ Extract the line `double subtotal = unitPrice * quantity;` into `subtotal(unitPr
 **Solution:** The method returns the product: `static double subtotal(double unitPrice, int quantity) { return unitPrice * quantity; }`. Calling it with `2.5` and `4` returns `10.0`.
 
 Avoid extracting a one-line expression solely to reduce line length; prefer names that explain a concept or isolate a meaningful task.
+
+## References
+
+- [Extract method refactoring](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/refactoring/ref-refactorings.htm)

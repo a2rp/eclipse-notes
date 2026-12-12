@@ -24,3 +24,7 @@ Change a greeting string, inspect the diff, stage only its source file, and comm
 **Solution:** The staged diff shows only the greeting change; commit it as `Update greeting text`. Confirm the file leaves the unstaged list. Push only when the remote and branch are ready.
 
 If Git Staging is unavailable, confirm EGit is installed and the project is inside a Git repository.
+
+## References
+
+- [EGit User Guide](https://help.eclipse.org/latest/topic/org.eclipse.egit.doc/help/EGit/User_Guide/Introduction.html)

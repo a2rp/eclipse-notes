@@ -29,3 +29,7 @@ worker.start();
 **Solution:** Set a breakpoint inside the lambda, start Debug, select the worker thread in Debug view, and inspect the call stack. Resume to see its output. Thread scheduling means the print order relative to other threads is not always fixed.
 
 Do not edit shared variables from the debugger without understanding synchronization; a temporary change can hide a concurrency defect.
+
+## References
+
+- [Debug view](https://help.eclipse.org/latest/topic/org.eclipse.debug.ui/reference/ref-debug_view.htm)

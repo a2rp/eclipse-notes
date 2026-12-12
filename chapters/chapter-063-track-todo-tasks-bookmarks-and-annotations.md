@@ -24,3 +24,7 @@ Replace `// TODO: improve` in a method with an actionable comment, implement the
 **Solution:** Example: `// TODO: reject null names before formatting` becomes a null check with a clear exception or fallback. Remove the TODO when behavior is complete and tested.
 
 Do not treat annotations as decoration; check the corresponding view and resolve relevant errors before delivery.
+
+## References
+
+- [Tasks view](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/reference/ref-27.htm)

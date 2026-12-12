@@ -24,3 +24,7 @@ Edit `Calculator.add` and an unrelated note file. Commit only the Java change.
 **Solution:** Stage `Calculator.java` alone, verify the staged diff excludes the note file, and commit `Add calculator addition method`. The note remains unstaged for a separate change.
 
 A green clean status means no uncommitted changes; it does not mean the code passed tests. Run the project's checks before sharing.
+
+## References
+
+- [EGit staging and committing](https://help.eclipse.org/latest/topic/org.eclipse.egit.doc/help/EGit/User_Guide/Tasks.html)

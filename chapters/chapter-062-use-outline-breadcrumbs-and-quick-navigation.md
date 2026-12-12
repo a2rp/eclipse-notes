@@ -24,3 +24,7 @@ Create a class with two fields and three methods, then use Outline to visit each
 **Solution:** Open the Java file, open Outline if needed, and select each member. If the tree is stale, save the file and wait for parsing/building to complete.
 
 Outline reflects structure, not necessarily execution order. Use a debugger to follow runtime flow.
+
+## References
+
+- [Outline view](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/views/ref-outline.htm)

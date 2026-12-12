@@ -24,3 +24,7 @@ Create `com.example.app`, `com.example.service`, and `com.example.model`; place 
 **Solution:** Use Eclipse Move to place each type and update imports. `Main` calls the service; the service constructs/uses the model. Build and run to confirm references remain valid.
 
 Do not move files in the operating system while Eclipse is open unless you refresh and repair project metadata afterward.
+
+## References
+
+- [Java refactorings](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/refactoring/ref-refactorings.htm)

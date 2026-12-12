@@ -24,3 +24,7 @@ Clone a small repository, import its project, inspect its branch and remote, the
 **Solution:** Confirm the working tree is clean, identify the current branch and remote in Git Repositories, and open the README/project files. This verifies the clone without changing shared history.
 
 If authentication fails, check the account's configured credential helper and access permissions; never paste a personal token into source code.
+
+## References
+
+- [EGit cloning repositories](https://help.eclipse.org/latest/topic/org.eclipse.egit.doc/help/EGit/User_Guide/Tasks.html)

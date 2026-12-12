@@ -24,3 +24,7 @@ Create `Calculator.multiply` and call it from two classes. Find its declaration 
 **Solution:** Search for references to `multiply`; Eclipse returns the declaration and calls. Use the result list to open each location. If a call is not found, ensure the project builds and the method name is correct.
 
 Text search can match comments and generated files; inspect each result before changing it.
+
+## References
+
+- [Search dialog](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/reference/ref-31.htm)

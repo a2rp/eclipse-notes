@@ -24,3 +24,7 @@ Create `OrderController -> OrderService -> PriceCalculator` calls. Open Call Hie
 **Solution:** The hierarchy shows `OrderService` as a caller and `OrderController` through its call to the service. Expand each level; verify source manually because indirect or reflective calls may not appear.
 
 Use hierarchy views before large refactors, then run tests because static relationships do not prove runtime behavior.
+
+## References
+
+- [Type Hierarchy view](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/views/ref-type-hierarchy.htm)
