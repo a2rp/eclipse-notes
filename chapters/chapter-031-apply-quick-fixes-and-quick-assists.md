@@ -34,3 +34,7 @@ class Bill {
 **Solution:** Import `java.util.List` if the type is used, extract the multiplication into `total`, and return it. For `total(2.5, 4)`, the result is `10.0`.
 
 Do not apply a fix just because it removes a red marker; understand whether the new code preserves the intended behavior.
+
+## References
+
+- [Quick fixes](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/concepts/concept-quickfix.htm)

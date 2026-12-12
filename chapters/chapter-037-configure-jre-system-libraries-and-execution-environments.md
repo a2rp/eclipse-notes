@@ -29,3 +29,7 @@ System.out.println(System.getProperty("java.home"));
 **Solution:** Put the statements inside `main`; run the class and inspect Console. The first line is the runtime version and the second is the runtime home. Compiler compliance is a separate project setting.
 
 A project that compiles against a newer API may fail on an older runtime. Match the execution environment to the version you intend to support.
+
+## References
+
+- [Execution environments](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-JREs.htm)

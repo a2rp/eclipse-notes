@@ -24,3 +24,7 @@ Create a source file with `System.out.println("नमस्ते, Java!");`, sa
 **Solution:** Set the project/file encoding to UTF-8, save, and run. The Console should display the intended characters if its font and output encoding support them.
 
 Do not change a file's encoding blindly; first confirm the current encoding so you do not corrupt existing text.
+
+## References
+
+- [Text file encoding preferences](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/reference/ref-27.htm)

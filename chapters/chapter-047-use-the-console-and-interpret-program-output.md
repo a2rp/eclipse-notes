@@ -28,3 +28,7 @@ System.out.println("Total: " + quantity * cost);
 **Solution:** The Console prints `Total: 10.0`. Multiplication is evaluated before string concatenation.
 
 Do not leave a long-running process active when you are finished. Terminate it so it does not consume resources or confuse the next run.
+
+## References
+
+- [Console view](https://help.eclipse.org/latest/topic/org.eclipse.debug.ui/reference/ref-console.htm)

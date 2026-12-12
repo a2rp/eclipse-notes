@@ -24,3 +24,7 @@ Create a class with three methods. Collapse two, use Outline to jump to the thir
 **Solution:** Use the fold controls or editor menu, select the method in Outline, and use Go to Line. This demonstrates navigation without scrolling through the entire file.
 
 If a color theme makes comments and strings indistinguishable, change the editor colors or theme and verify contrast in a real source file.
+
+## References
+
+- [Java editor preferences](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/preferences/java/editor/ref-preferences-editor.htm)

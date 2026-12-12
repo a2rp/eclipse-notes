@@ -24,3 +24,7 @@ Your app needs a third-party JSON library on several developers' machines. Choos
 **Solution:** Use Maven or Gradle and declare the library's coordinates and version. Refresh the project and verify the dependency resolves. The precise coordinates depend on the selected library, so do not guess them.
 
 Avoid copying arbitrary JARs from unknown sources into a project. Verify provenance and keep dependency versions intentional.
+
+## References
+
+- [Java build path libraries](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/ref-properties-build-path.htm)

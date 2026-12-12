@@ -29,3 +29,7 @@ System.out.println(total);
 **Solution:** Set a breakpoint on the total line and step over it. It computes `9`, revealing that multiplication is needed: `int total = price * count;`. Rerun; output is `18`.
 
 Debug the first point where the actual value differs from the expected value, not merely the final print statement.
+
+## References
+
+- [Java debugging](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-debug.htm)

@@ -24,3 +24,7 @@ Create a class that prints `Build 1`, run it, change it to `Build 2`, clean the 
 **Solution:** After cleaning, Eclipse recompiles the source. The Console should display `Build 2`. If it shows old output, confirm the correct project and launch configuration are selected.
 
 Never delete a folder just because it looks generated until you confirm its role and whether your build tool recreates it.
+
+## References
+
+- [Building projects](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-13.htm)

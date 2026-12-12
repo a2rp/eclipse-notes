@@ -33,3 +33,7 @@ public class SumApp {
 **Solution:** Run `SumApp`; Console displays `20`. Then change one value and rerun to verify you are launching the intended class.
 
 If Run As is missing, check for the entry point, syntax errors, Java nature, build path, and selected resource.
+
+## References
+
+- [Running Java programs](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/gettingStarted/qs-3.htm)

@@ -24,3 +24,7 @@ Configure a harmless command that lists project files. Do not use a command that
 **Solution:** Choose the operating system's listing command, set the project as working directory, run it, and inspect the Console. On Windows `dir` runs through a command shell; on Unix-like systems `ls` is a common listing command. Tool configuration differs by platform.
 
 Avoid embedding secrets in external-tool arguments because launch configurations may be stored or shared.
+
+## References
+
+- [External tools](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-exttools.htm)

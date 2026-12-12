@@ -30,3 +30,7 @@ static int add(int a, int b) {
 **Solution:** Add the missing semicolon: `return a + b;`. Save and rebuild; the syntax error should disappear.
 
 Warnings can reveal real defects, but not every warning has the same importance. Understand the cause before suppressing it globally.
+
+## References
+
+- [Problems view](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/reference/ref-27.htm)

@@ -24,3 +24,7 @@ Create a class with an unused import and irregular indentation. Run import clean
 **Solution:** The unused import disappears and whitespace becomes consistent. No executable statements should change. If other edits appear, review them before committing.
 
 Keep cleanup profiles stable across teammates; otherwise each save can reintroduce formatting differences.
+
+## References
+
+- [Save actions](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/preferences/java/editor/ref-preferences-save-actions.htm)

@@ -34,3 +34,7 @@ static double toFahrenheit(double c) {
 **Solution:** At `0` Celsius the method returns `32.0`; at `100` it returns `212.0`. Generate or preview Javadoc using the project tools after checking that the comments accurately describe units.
 
 Do not use Javadoc tags mechanically: add `@return` only where a value is returned and `@throws` only for relevant exceptions.
+
+## References
+
+- [Javadoc support](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks--Javadoc.htm)

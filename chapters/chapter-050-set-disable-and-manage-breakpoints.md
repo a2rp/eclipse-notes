@@ -30,3 +30,7 @@ for (int count : new int[] {2, 1, 0, 4}) {
 **Solution:** Put a breakpoint on the print line with condition `count == 0`. Debug pauses only for the third element. If the variable is out of scope on that line, place the breakpoint where it is in scope.
 
 A breakpoint can bind to stale compiled code after a build issue. Clean/rebuild and confirm the correct project is running if source and execution appear mismatched.
+
+## References
+
+- [Breakpoints](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-breakpoints.htm)

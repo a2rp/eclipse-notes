@@ -30,3 +30,7 @@ static double toFahrenheit(double c) {
 **Solution:** Call `toFahrenheit(0)` and print the result; it is `32.0`. Using `9.0` ensures floating-point division. Integer division in `9 / 5` would lose the fractional part.
 
 When Eclipse reports multiple errors after one missing brace, fix the earliest structural error first; later markers may be consequences.
+
+## References
+
+- [Java editor](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/ref-java-editor.htm)

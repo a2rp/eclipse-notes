@@ -31,3 +31,7 @@ public class Welcome {
 **Solution:** Set Program arguments to `Mina`; output is `Welcome, Mina`. Clear the argument and rerun; output is `Welcome, friend`.
 
 A common bug is reading `args[0]` without checking the length, which throws an array bounds exception when no argument is supplied.
+
+## References
+
+- [Java application launch configuration](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/ref-launchconfiguration-arguments.htm)

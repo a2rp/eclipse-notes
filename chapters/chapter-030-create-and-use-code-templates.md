@@ -24,3 +24,7 @@ Create a template named `helloLine` that inserts a `println` statement with an e
 **Solution pattern:** `System.out.println("${message}");`. Invoke it in a method, fill `message` with `"Hello"`, and run the class. The output is `Hello`.
 
 If your template does not appear, check its context (Java statement, type body, or comment) and its name/prefix.
+
+## References
+
+- [Code templates](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-templates.htm)

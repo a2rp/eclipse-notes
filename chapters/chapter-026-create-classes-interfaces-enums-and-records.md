@@ -33,3 +33,7 @@ class Task {
 **Solution:** Create the types through New > Enum/Class or in separate source files, initialize `title` and `status`, then call `show()`. It prints text such as `Read: TODO`.
 
 A common mistake is naming a public class differently from its file; use Eclipse's rename refactoring if you need to change it later.
+
+## References
+
+- [Java types in Eclipse JDT](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/concepts/concept-java-elements.htm)

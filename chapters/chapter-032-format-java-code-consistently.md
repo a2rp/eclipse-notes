@@ -36,3 +36,7 @@ static int area(int width, int height) {
 `area(4, 3)` returns `12`. Use the team's configured profile rather than manually aligning spaces differently in each file.
 
 A common mistake is to commit a broad formatter change alongside a bug fix without mentioning it; keep diffs easy to review.
+
+## References
+
+- [Java formatter](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/preferences/java/codestyle/ref-preferences-formatter.htm)

@@ -31,3 +31,7 @@ public class TextTools {
 **Solution:** Ensure `src` is on the Java build path, keep the package declaration and directory aligned, then import `com.example.util.TextTools` in `Main`. Calling `TextTools.upper("eclipse")` returns `ECLIPSE`.
 
 Do not fix a source-root problem by copying the class into several folders; correct the project layout instead.
+
+## References
+
+- [Java build path](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/concepts/concept-java-build-path.htm)

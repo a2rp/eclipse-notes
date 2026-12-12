@@ -33,3 +33,7 @@ public class Greeter {
 **Solution:** Create a launch configuration with program argument `Mina`; the Console prints `Hello, Mina`. With no argument it prints `Hello, friend`.
 
 Program arguments are not the same as VM arguments. Put application input in Program arguments; use VM arguments for Java runtime options.
+
+## References
+
+- [Launch configurations](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-java-local-configuration.htm)

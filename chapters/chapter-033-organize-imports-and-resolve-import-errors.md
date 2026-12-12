@@ -34,3 +34,7 @@ class Names {
 **Solution:** Add the `java.util.List` import, run `printNames`, and the Console shows `Asha` then `Ravi`. If `List.of` is unavailable, the project's Java level may be too old or the runtime configuration may not match.
 
 Do not fix a missing import by adding arbitrary JARs; identify the actual type and dependency first.
+
+## References
+
+- [Organize imports](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-35.htm)

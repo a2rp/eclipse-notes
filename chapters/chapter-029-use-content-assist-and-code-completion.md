@@ -24,3 +24,7 @@ Use Content Assist to write `System.out.println("Ready");` without typing the en
 **Solution:** Type a prefix such as `System.out.pr`, request proposals, choose `println`, add the string argument, and complete the statement. The resulting code prints `Ready`.
 
 Completion is context-sensitive. If proposals are surprising, check that the cursor is inside the intended method and that the file has no earlier syntax error.
+
+## References
+
+- [Content assist](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-100.htm)

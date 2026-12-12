@@ -24,3 +24,7 @@ A team deploys on Java 17 and wants to use only features and APIs available ther
 **Solution:** Configure the project's execution environment and compiler/API compliance to Java 17 or a compatible supported target. Build and test with that environment, and ensure dependencies also support it.
 
 Do not raise compliance just to silence an error without checking the target runtime and team requirements.
+
+## References
+
+- [Java compiler preferences](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/preferences/java/compiler/ref-preferences-compliance.htm)

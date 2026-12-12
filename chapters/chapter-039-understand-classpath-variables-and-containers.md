@@ -24,3 +24,7 @@ A project refers to `C:\Users\Sam\libs\utility.jar`, which does not exist on ano
 **Solution:** Prefer declaring the library in Maven/Gradle. If a local library is required, store it in a documented project-relative folder and configure the build path accordingly; avoid embedding one user's home path.
 
 A variable does not magically distribute a library. The file or dependency still needs to be available.
+
+## References
+
+- [Classpath variables](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/preferences/java/buildpath/ref-preferences-user-libraries.htm)
