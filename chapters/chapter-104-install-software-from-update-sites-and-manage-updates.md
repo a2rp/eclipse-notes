@@ -24,3 +24,7 @@ Write a five-step update plan for a development machine.
 **Solution:** Record current versions; back up source/workspace; verify compatibility and trusted source; install a small update and restart; open a test project, build, and run tests before relying on the new environment.
 
 Do not interrupt an installation midway. Let Eclipse finish and restart when prompted.
+
+## References
+
+- [Installing new software](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-124.htm)

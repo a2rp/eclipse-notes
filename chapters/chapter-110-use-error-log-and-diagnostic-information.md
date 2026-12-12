@@ -24,3 +24,7 @@ Eclipse fails to import a project. Record steps, expected result, actual result,
 **Solution:** Include the exact import type and project location, the observed message/stack trace, and whether a clean test workspace reproduces it. Remove tokens, passwords, and personal file paths before sharing.
 
 A log may include sensitive local paths; review it before posting publicly.
+
+## References
+
+- [Error Log view](https://help.eclipse.org/latest/topic/org.eclipse.pde.doc.user/guide/tools/views/error_log.htm)

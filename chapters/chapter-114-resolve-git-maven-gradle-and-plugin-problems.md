@@ -24,3 +24,7 @@ For a failed Gradle refresh, record the build tool version, configured JVM, erro
 **Solution:** Run the wrapper from the repository root, compare its output with Eclipse sync, inspect proxy/repository and JVM settings, then refresh. Do not edit source until the environment issue is understood.
 
 Change one configuration at a time so you can identify which change resolved the problem.
+
+## References
+
+- [EGit User Guide](https://help.eclipse.org/latest/topic/org.eclipse.egit.doc/help/EGit/User_Guide/Introduction.html)

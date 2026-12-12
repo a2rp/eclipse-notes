@@ -46,3 +46,7 @@ class OrderCalculatorTest {
 ```
 
 **Expected result:** The test passes. If JUnit types are unresolved, verify the test dependency and refresh the Maven project; do not add unrelated JARs manually.
+
+## References
+
+- [Maven getting started](https://maven.apache.org/guides/getting-started/index.html)

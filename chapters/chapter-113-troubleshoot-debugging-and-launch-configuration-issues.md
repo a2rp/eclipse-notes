@@ -24,3 +24,7 @@ Put a breakpoint in a branch guarded by `if (score > 100)`, then run with `score
 **Solution:** The breakpoint is not reached because the condition is false. Change the input or breakpoint location to investigate the branch; debugger behavior is correct.
 
 Do not leave a remote debug port exposed while troubleshooting; bind it to a trusted interface and close it afterward.
+
+## References
+
+- [Java debugging](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-debug.htm)

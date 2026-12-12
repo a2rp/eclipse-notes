@@ -24,3 +24,7 @@ Export only a formatter profile and one editor preference, import them into a te
 **Solution:** Select the minimal preferences, export them, inspect for machine-specific paths, import to the test workspace, then format a sample class. If the result differs, check plug-in versions and profile selection.
 
 Keep a copy of your current preferences before importing a large settings file.
+
+## References
+
+- [Exporting preferences](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-41.htm)

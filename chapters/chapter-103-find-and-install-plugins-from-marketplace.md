@@ -24,3 +24,7 @@ Find a test-related plug-in, inspect its supported Eclipse versions and dependen
 **Solution:** Proceed only if compatible and trusted, restart as requested, verify its view/command, then test on a small project. If it fails, capture the Error Log and remove/disable it using supported mechanisms.
 
 Do not install from an untrusted marketplace mirror or accept unfamiliar certificates without understanding the source.
+
+## References
+
+- [Eclipse Marketplace Client](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-124.htm)

@@ -24,3 +24,7 @@ Record startup time, workspace load time, build time, open projects, and recent 
 **Solution:** Compare before/after one controlled change at a time. Keep the change only if it improves the measured bottleneck without breaking project tools.
 
 If performance worsens after a plug-in install, isolate that plug-in before changing project source or deleting indexes.
+
+## References
+
+- [Eclipse startup options](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.isv/reference/misc/runtime-options.html)

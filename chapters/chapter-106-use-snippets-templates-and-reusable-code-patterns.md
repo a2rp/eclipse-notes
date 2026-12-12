@@ -24,3 +24,7 @@ Create a snippet for parsing an integer from text and handling invalid input.
 **Solution example:** Insert `try { int value = Integer.parseInt(text); } catch (NumberFormatException ex) { /* handle invalid input */ }`. Replace the comment with a real response, such as returning a validation error; do not silently ignore malformed input.
 
 Do not store secrets or destructive shell commands in reusable snippets.
+
+## References
+
+- [Java code templates](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-templates.htm)

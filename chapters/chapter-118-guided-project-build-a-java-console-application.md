@@ -61,3 +61,7 @@ public class Main {
 ```
 
 **Expected result:** `1. Review Java basics`. Extend this version with a `Scanner` menu after the list behavior is correct.
+
+## References
+
+- [Java getting started](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/gettingStarted/qs-3.htm)

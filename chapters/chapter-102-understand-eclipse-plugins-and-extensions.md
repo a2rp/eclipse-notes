@@ -24,3 +24,7 @@ Before installing a new editor, record its purpose, compatibility, maintenance s
 **Solution:** Install only if it supports the current Eclipse release and fills a real need; test it in a small project, keep a workspace backup, and record the installation version. Otherwise use built-in tools or defer installation.
 
 A plug-in can run code inside the IDE; treat its source and update channel as software you trust with your workspace.
+
+## References
+
+- [Eclipse plug-in development](https://help.eclipse.org/latest/topic/org.eclipse.pde.doc.user/guide/intro/pde_overview.htm)

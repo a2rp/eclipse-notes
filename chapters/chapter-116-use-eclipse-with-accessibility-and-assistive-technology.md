@@ -24,3 +24,7 @@ Use Eclipse without a mouse to open a project, edit a file, inspect a compiler e
 **Solution:** Navigate via menus/command search, use keyboard focus to select resources, read the Problems entry, and launch a test. Adjust view/font/theme settings where possible; document remaining barriers with reproducible steps.
 
 Accessibility needs differ; ask the actual user which settings and interaction methods work best for them.
+
+## References
+
+- [Eclipse accessibility](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/accessibility.htm)

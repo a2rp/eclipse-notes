@@ -35,3 +35,7 @@ Create a Java utility with a method that safely calculates a total, add tests fo
 **Solution outline:** Define the expected rules; write tests; implement; use a breakpoint to inspect any wrong intermediate value; run focused and full tests; review the diff; stage only source/tests; commit with a clear message; push the correct branch. Confirm the remote branch contains the commit.
 
 Continue learning by building small projects and reviewing compiler/test feedback. Keep this checklist as a self-assessment, not as a substitute for testing real project requirements.
+
+## References
+
+- [Eclipse IDE User Guide](https://help.eclipse.org/latest/index.jsp)

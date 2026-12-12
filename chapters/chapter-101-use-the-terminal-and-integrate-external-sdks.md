@@ -24,3 +24,7 @@ Run `java -version` in a terminal and print `System.getProperty("java.version")`
 **Solution:** Compare both outputs. If they differ, inspect terminal PATH and Eclipse Installed JREs/project runtime. Choose the intended versions explicitly and rerun the project.
 
 Be careful when pasting shell commands; inspect any command that deletes, overwrites, or uploads files before execution.
+
+## References
+
+- [Eclipse external tools](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-exttools.htm)

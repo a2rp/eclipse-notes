@@ -24,3 +24,7 @@ Create a small project, commit it, back up the workspace while Eclipse is closed
 **Solution:** Import from the repository or project directory, refresh its build model, and run the application/tests. Verify source and dependencies work without relying on the old workspace metadata.
 
 Never store a single backup beside the only copy of the project; use a separate location and verify recovery.
+
+## References
+
+- [Workspace concepts](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-5.htm)

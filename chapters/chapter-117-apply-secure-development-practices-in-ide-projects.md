@@ -24,3 +24,7 @@ A staged `config.properties` contains `api.key=abc123`. What steps should you ta
 **Solution:** Remove the key from the file and staging area, replace it with an environment/secret-store lookup, verify the staged diff, and ensure the credential is revoked/rotated if it was ever committed or shared. Add an appropriate ignore/configuration rule without hiding required examples.
 
 A secret removed in a later commit can still exist in Git history; rotate it rather than assuming deletion is enough.
+
+## References
+
+- [OWASP Secure Coding Practices](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/)

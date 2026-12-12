@@ -43,3 +43,7 @@ static double calculateSubtotal(double price, int quantity) {
 ```
 
 **Expected result:** `calculateSubtotal(5.0, 3)` returns `15.0`; negative quantity is rejected. Run focused tests and the full project suite after refactoring.
+
+## References
+
+- [Eclipse Java debugging](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/tasks/tasks-debug.htm)

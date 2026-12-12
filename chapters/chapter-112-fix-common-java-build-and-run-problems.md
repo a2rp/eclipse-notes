@@ -24,3 +24,7 @@ A program builds but prints nothing. It contains `System.out.println("Ready")` i
 **Solution:** Confirm the helper method is actually called from `main`, verify the correct launch configuration is selected, and inspect the matching Console. Compilation only proves the method is valid, not that execution reaches it.
 
 Fix the first meaningful diagnostic; do not add random libraries or change JDK versions without evidence.
+
+## References
+
+- [Java build path](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/concepts/concept-java-build-path.htm)

@@ -24,3 +24,7 @@ Add a validation rule to a method and prepare the change for review.
 **Solution:** Create/confirm a feature branch; add failing test; implement the rule; run focused and full tests; format; inspect diff/status; stage source and tests only; commit with a behavior-focused message; push the branch.
 
 A fast workflow is not skipping verification; it is getting useful feedback in small steps.
+
+## References
+
+- [Eclipse workbench user guide](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-4.htm)

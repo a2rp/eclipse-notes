@@ -40,3 +40,7 @@ Describe how to change one Java method safely.
 **Solution:** Reproduce behavior, add/update a test, make a focused edit, inspect Problems, run tests, review the diff, stage only relevant files, commit clearly, and push the intended branch.
 
 Use this glossary as a quick review; consult the relevant chapter for complete examples and troubleshooting steps.
+
+## References
+
+- [Eclipse platform concepts](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-1.htm)

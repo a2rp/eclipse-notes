@@ -24,3 +24,7 @@ Write a safe troubleshooting sequence for a workspace that hangs while loading.
 **Solution:** Record the error; close Eclipse; verify Java/disk/permissions; start a fresh workspace; if it works, back up source and isolate recent plug-ins or project state; use logs and supported recovery. Restore projects by importing rather than deleting the old workspace.
 
 Do not run cleanup commands that recursively remove workspace folders unless you have verified the exact target and a backup.
+
+## References
+
+- [Eclipse troubleshooting](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-129.htm)

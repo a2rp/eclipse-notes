@@ -26,3 +26,7 @@ Add a rule that rejects a blank display name. Include one valid and one invalid 
 **Example implementation:** `if (name == null || name.isBlank()) throw new IllegalArgumentException("name is required");` Use only if the project's Java level supports `isBlank`; otherwise use an equivalent check.
 
 A good collaboration workflow keeps history understandable and makes the change easy for another developer to review.
+
+## References
+
+- [EGit User Guide](https://help.eclipse.org/latest/topic/org.eclipse.egit.doc/help/EGit/User_Guide/Introduction.html)

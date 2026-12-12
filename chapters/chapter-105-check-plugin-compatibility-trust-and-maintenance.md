@@ -24,3 +24,7 @@ Create a checklist with compatibility, source, maintenance, dependencies, permis
 **Solution:** Install only when each critical item is acceptable, then test it in isolation and keep a removal/recovery plan. If source or compatibility is unclear, do not use it for sensitive or production work.
 
 Keep plug-in updates deliberate; uncontrolled changes can make teammates' IDEs behave differently.
+
+## References
+
+- [Eclipse software installation](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-124.htm)
