@@ -26,3 +26,7 @@ Choose the needed IDE capability for each task: (a) edit and debug Java, (b) edi
 **Solution:** (a) JDT; (b) CDT; (c) web/server tooling such as Web Tools Platform plus a compatible server integration. Verify the current package description before installing because bundle contents vary.
 
 A common mistake is selecting every available plug-in at the start. Extra tools can make the interface harder to learn; add only what the current goal requires.
+
+## References
+
+- [Eclipse packages](https://www.eclipse.org/downloads/packages/)

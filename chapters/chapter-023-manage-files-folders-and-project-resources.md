@@ -30,3 +30,7 @@ try (var in = Main.class.getResourceAsStream("/greeting.txt")) {
 **Solution:** Place the file in the resource directory and run `Main`; it prints the message. The `null` check handles a missing resource. Non-Maven projects may need a resource folder added to the build path.
 
 Do not keep generated `.class` files mixed with source files.
+
+## References
+
+- [Workbench resources](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-7.htm)

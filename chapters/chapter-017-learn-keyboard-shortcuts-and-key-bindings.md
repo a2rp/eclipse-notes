@@ -24,3 +24,7 @@ Choose commands for save, format, open resource, open type, and quick fix. Recor
 **Solution:** The exact list varies. A valid answer records five available commands and their observed bindings, then verifies them in an editor. For example, use the Format command on a Java class and confirm indentation changes.
 
 Avoid changing a binding before checking whether Eclipse already has a suitable default; a conflicting custom shortcut can make commands unpredictable.
+
+## References
+
+- [Key bindings](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-48.htm)

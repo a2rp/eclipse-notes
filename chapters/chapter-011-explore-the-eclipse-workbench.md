@@ -24,3 +24,7 @@ Create a Java project, open a source editor, Problems, Package Explorer, and Con
 **Solution:** Source text is in the editor; project structure is in Package Explorer; compile diagnostics appear in Problems; runtime text appears in Console. These are distinct views even if their tabs share one pane.
 
 If a view is missing, use the view-opening command. Resetting the whole perspective is a last resort because it can discard your chosen layout.
+
+## References
+
+- [Workbench user guide](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-4.htm)

@@ -24,3 +24,7 @@ Open a class, change one printed message, save it, then close and reopen the cla
 **Solution:** Save before closing, reopen from Package Explorer, and confirm the updated string is present. If the save prompt appears, the file still had unsaved edits.
 
 If Eclipse asks to save and you choose Discard, the unsaved changes are lost. Use Save All before running when several files have been edited.
+
+## References
+
+- [Editors](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-4.htm)

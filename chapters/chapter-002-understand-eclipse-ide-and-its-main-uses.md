@@ -30,3 +30,7 @@ System.out.println(price * count);
 **Solution:** It prints `21`. Java multiplies the two integer values, and `println` displays the result. Type it in a class's `main` method, run it, and confirm the Console output.
 
 Remember that syntax highlighting is helpful but is not proof that a program is correct. Compilation and tests check different kinds of mistakes.
+
+## References
+
+- [Eclipse IDE](https://eclipseide.org/)

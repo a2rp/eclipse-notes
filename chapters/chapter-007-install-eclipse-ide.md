@@ -32,3 +32,7 @@ public class Main {
 **Solution:** Save the class, run it as a Java application, and confirm the Console displays the exact message. A successful test verifies that the IDE starts, Java tools are present, and a launch can execute.
 
 If Eclipse fails before showing the workspace selector, first check its required launch runtime and architecture compatibility rather than deleting project files.
+
+## References
+
+- [Eclipse IDE downloads](https://www.eclipse.org/downloads/)

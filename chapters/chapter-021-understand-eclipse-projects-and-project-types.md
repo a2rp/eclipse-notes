@@ -24,3 +24,7 @@ Pick a project type for each goal: (a) store plain text, (b) compile Java, (c) b
 **Solution:** (a) General project; (b) Java project; (c) Maven project imported or created with Maven integration. Choosing a type that matches project structure prevents duplicate or conflicting builders.
 
 Do not create a second nested project inside an existing project unless that layout is intentional.
+
+## References
+
+- [Eclipse projects](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-2.htm)

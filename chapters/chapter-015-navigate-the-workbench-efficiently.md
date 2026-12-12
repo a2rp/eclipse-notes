@@ -30,3 +30,7 @@ class GreetingService {
 **Solution:** Use Open Resource for both files and declaration navigation on `greeting()`. The method returns `"Welcome"`; the caller can print that value. Save files first so Eclipse indexes the latest source.
 
 If a search returns no result, confirm the project is open and built, and that the name is spelled correctly.
+
+## References
+
+- [Eclipse workbench navigation](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/gettingStarted/qs-35.htm)

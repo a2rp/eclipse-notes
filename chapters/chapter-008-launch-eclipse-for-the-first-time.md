@@ -24,3 +24,7 @@ Create a text file outside your project named `workspace-notes.txt` and record t
 **Solution example:** `Workspace: D:\dev\eclipse-workspace; tools: Java Development Tools; project JDK: installed JDK selected in project settings.` Keep personal machine paths out of shared source files.
 
 A common mistake is choosing a folder called `eclipse` for both the program and the workspace. Separate names make backups and upgrades easier.
+
+## References
+
+- [Eclipse workbench](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-4.htm)

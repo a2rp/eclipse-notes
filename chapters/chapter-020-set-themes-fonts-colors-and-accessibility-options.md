@@ -24,3 +24,7 @@ Make line numbers visible, enlarge the editor font, navigate a project tree usin
 **Solution:** Configure the editor preferences, use Tab/arrow keys and Enter to select resources, then read the diagnostic in Problems. Record any area that cannot be reached or understood and adjust its view or theme.
 
 A theme that looks attractive in a screenshot may have poor contrast. Test your actual files and dialogs before settling on it.
+
+## References
+
+- [Eclipse accessibility](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/accessibility.htm)

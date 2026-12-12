@@ -33,3 +33,7 @@ public class Main {
 **Solution:** Save and run `Main`; the Console prints `Welcome, Sam!`. Change `Sam` to another name and rerun to verify the project rebuilds.
 
 If the Run command is unavailable, check the class name, `main` signature, project build errors, and JDK configuration.
+
+## References
+
+- [Creating a Java project](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/gettingStarted/qs-3.htm)

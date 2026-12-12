@@ -24,3 +24,7 @@ Arrange Package Explorer, editor, Outline, Problems, and Console so each is acce
 **Solution:** Use docking guides to create the layout, then switch perspectives and position debug views. Keep the editor as the largest pane; tab Problems and Console together if screen space is limited.
 
 If the layout becomes confusing, reset only the current perspective rather than deleting the workspace.
+
+## References
+
+- [Perspectives](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-7.htm)

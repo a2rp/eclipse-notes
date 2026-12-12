@@ -26,3 +26,7 @@ Write down your operating system, processor architecture, JDK version, Eclipse v
 **Solution example:** `Windows 64-bit; JDK 21; Eclipse 64-bit; workspace D:\dev\eclipse-workspace; 20 GB free; test program prints Ready.` Use versions supported by the Eclipse package you install; do not assume this sample version is required.
 
 If a command works in Eclipse but not in a terminal, the IDE may be using a configured JDK that is not on the system PATH.
+
+## References
+
+- [Eclipse installation guide](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-129.htm)

@@ -24,3 +24,7 @@ Change a personal editor preference and inspect a project's Java compiler settin
 **Solution:** A general editor appearance preference is commonly workspace-level; compiler compliance can be configured per project. Exact scope depends on the setting, so read its location and project property page.
 
 Avoid exporting personal paths or machine-specific JDK locations as if they were portable team configuration.
+
+## References
+
+- [Preferences](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/tasks/tasks-17.htm)

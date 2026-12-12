@@ -33,3 +33,7 @@ public class JdkCheck {
 **Solution:** The Console prints the running Java version and runtime home. Compare them with your intended JDK. The runtime property alone does not reveal the compiler compliance level; inspect the project compiler settings for that.
 
 Do not delete an older JDK until you know which projects still depend on it.
+
+## References
+
+- [Java downloads](https://www.oracle.com/java/technologies/downloads/)

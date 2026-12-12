@@ -24,3 +24,7 @@ For a sample project, list three source/configuration files and three kinds of w
 **Solution example:** Source/project files: `Main.java`, `pom.xml`, `.project`. Workspace state: open perspective, workbench layout, indexes. Keep the source list under version control as appropriate; do not rely on layout metadata to preserve code.
 
 A common mistake is deleting the entire workspace to fix one project marker. First identify whether the issue belongs to source, project configuration, or workspace state.
+
+## References
+
+- [Workspace concepts](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-5.htm)

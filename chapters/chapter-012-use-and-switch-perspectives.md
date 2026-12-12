@@ -24,3 +24,7 @@ Run a program in Run mode and then start it in Debug mode. Record which views be
 **Solution example:** Run mode foregrounds the editor and Console; Debug mode foregrounds Debug, Variables, Breakpoints, and Console. The exact layout depends on preferences and Eclipse package.
 
 Do not close a project just because you want a different set of views. Change perspective instead.
+
+## References
+
+- [Perspectives](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-4.htm)

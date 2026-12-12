@@ -24,3 +24,7 @@ Create `Main.java`, a package, a `README.txt`, and a build file. Find each one i
 **Solution:** Package Explorer is convenient for `Main` and its package; Project Explorer is convenient for the root README and build file. Open Resource can find any of them by name.
 
 If the tree shows stale information after an external file operation, refresh the project before recreating a file that may already exist.
+
+## References
+
+- [Package Explorer](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/reference/views/ref-view-package-explorer.htm)

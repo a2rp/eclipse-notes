@@ -31,3 +31,7 @@ public class GreetingService {
 **Solution:** Put both classes in the same package (with matching `package` declarations). In `Main.main`, create `new GreetingService()` and print `service.greeting()`. The output is `Hello from a package`.
 
 Do not manually create a directory with a package name that disagrees with the source declaration; let the New Package wizard keep them aligned.
+
+## References
+
+- [Java packages](https://help.eclipse.org/latest/topic/org.eclipse.jdt.doc.user/concepts/concept-java-packages.htm)

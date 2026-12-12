@@ -34,3 +34,7 @@ public class VersionReport {
 **Solution:** Create a Java project, add this class, run it, and read the Console. The displayed value is the runtime version for that launch. It does not by itself prove the project's source compliance setting; inspect the project's Java compiler settings for that.
 
 Do not solve a missing-JDK error by downloading random JAR files. Configure a proper JDK installation instead.
+
+## References
+
+- [Java documentation](https://docs.oracle.com/en/java/)

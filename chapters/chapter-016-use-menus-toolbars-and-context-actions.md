@@ -32,3 +32,7 @@ public class StartHere {
 **Solution:** Run `StartHere`; the Console prints the message. The other class can contain helper methods but cannot be launched as a standard Java application without an entry point.
 
 Do not use a project-level command when you intend to rename a single method; select the method or use the Java refactoring command from its source.
+
+## References
+
+- [Workbench user guide](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-4.htm)

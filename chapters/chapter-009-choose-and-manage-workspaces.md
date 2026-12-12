@@ -24,3 +24,7 @@ Write a two-line plan naming a practice workspace and a team-project workspace, 
 **Solution example:** `Practice: D:\dev\learning-ws. Team: D:\dev\team-ws; clone team repositories into a project folder visible from the team workspace.` The exact path is your choice.
 
 Do not move a workspace folder while Eclipse is open. Close the IDE first, then select the new location on the next launch.
+
+## References
+
+- [Workspace concepts](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-5.htm)

@@ -24,3 +24,7 @@ Place Package Explorer left, source editor center, and Problems and Console in a
 **Solution:** Drag view tabs to docking guides until the explorer is beside the editor and the two diagnostic/output views share a bottom pane. Save the layout by keeping the perspective or using the available perspective-save command.
 
 A common mistake is confusing a view tab with a file tab. Closing a view hides a tool; closing an editor closes a file tab.
+
+## References
+
+- [Views](https://help.eclipse.org/latest/topic/org.eclipse.platform.doc.user/concepts/concepts-4.htm)
